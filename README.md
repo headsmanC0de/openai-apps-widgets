@@ -2,6 +2,13 @@
 
 The OpenAI Apps Directory Kit packages React directory widgets and a companion MCP server so you can build a specialized directory-style ChatGPT app without managing separate hosting for front-end assets.
 
+<p align="center">
+  <strong>Watch the quick video demo</strong><br>
+  <a href="https://youtu.be/xamkR7ScU3M" target="_blank">
+    <img src="https://img.youtube.com/vi/xamkR7ScU3M/hqdefault.jpg" alt="OpenAI Apps Directory Kit demo video" width="640">
+  </a>
+</p>
+
 ## Prerequisites
 
 - Node.js 18 or newer
